@@ -1,5 +1,12 @@
 # JJU Pixel
 
+**[⬇ Download for Windows · 下载 Windows 桌宠（ZIP）](https://github.com/Juhoonpotato/JJU-Pixel/releases/latest/download/JJU-Pixel-Windows.zip)**
+
+Windows 10/11 (64-bit) · [All releases / 所有版本](https://github.com/Juhoonpotato/JJU-Pixel/releases)
+
+Extract the ZIP and double-click `JJU-Pixel.exe`.  
+解压后双击 `JJU-Pixel.exe` 即可运行。
+
 [English](#english) · [简体中文](#简体中文)
 
 A tiny pixel companion for your Windows desktop. He reads, makes beats, and scrunches up his eyebrows when the ramen is just right. 💙
@@ -16,8 +23,8 @@ A tiny pixel companion for your Windows desktop. He reads, makes beats, and scru
 
 JJU Pixel runs on 64-bit Windows 10 (22H2 recommended) and Windows 11. It needs .NET Framework 4.8 and Windows media components. It runs offline without installation or administrator access. The menus are in Chinese.
 
+- **[Windows app · Releases](https://github.com/Juhoonpotato/JJU-Pixel/releases)** — Under **Assets**, look for `JJU-Pixel-Windows.zip`. Extract it to a writable folder and double-click `JJU-Pixel.exe`. If no app ZIP is listed yet, use the source instructions below.
 - **If you have the source files**, extract the ZIP, open the folder containing `Mini.cs`, and double-click `build.cmd`. Once the build finishes, open `bin` and double-click `JJU-Pixel.exe`. The script uses the local Windows C# compiler and WinMetadata without downloading dependencies.
-- **If you already have the app**, extract it to a folder you can write to and double-click `JJU-Pixel.exe`.
 
 Look for Ju near the bottom-right corner of your desktop. To quit, right-click him and choose **退出陪伴版**.
 
@@ -41,7 +48,9 @@ Click the hanger, hover to try on an outfit, then click to save or press Esc to 
 
 ### A January 3 surprise
 
-On January 3, Ju makes a moonlit wish at **01:03**, blows out the candles at **13:03**, and celebrates in a party hat at **13:13** (local time). Each scene lasts about 16 seconds. Keep your computer awake and the app running during each of those minutes. Missed scenes do not replay. You can see all three together at the end of the demo.
+To celebrate JUHOON’s birthday on January 3, I tucked three little surprises into JJU Pixel. If Ju happens to be keeping you company at one of these times, you’ll catch him making a moonlit wish at **01:03**, blowing out the candles at **13:03**, or celebrating in a party hat at **13:13** (your local time).
+
+No need to stay up or leave your computer on just for this. Each moment lasts about 16 seconds, and you can see all three side by side at the end of the [demo](demo.mp4) anytime. 🎂
 
 ### Privacy and local files
 
@@ -63,7 +72,7 @@ This is an independent fan project with no affiliation to the artist or his agen
 
 适用于 64 位 Windows 10（建议 22H2）和 Windows 11 桌面环境，需要 .NET Framework 4.8 及系统媒体组件。程序不需要联网、安装或管理员权限。
 
-- **成品包**　解压到可写文件夹，双击 JJU-Pixel.exe。小人会出现在桌面右下方附近。右键选择「退出陪伴版」即可关闭。
+- **[Windows 成品包 · Releases](https://github.com/Juhoonpotato/JJU-Pixel/releases)**　在 **Assets** 下找到 `JJU-Pixel-Windows.zip`，解压到可写文件夹，双击 `JJU-Pixel.exe`。如暂无成品包，可按下方说明从源码构建。小人会出现在桌面右下方附近。右键选择「退出陪伴版」即可关闭。
 - **从源码构建**　在解压后的项目根目录运行 build.cmd。编译成功后打开 bin 目录下的 JJU-Pixel.exe。脚本使用 Windows 本机的 C# 编译器和 WinMetadata，不下载依赖。
 
 ### 和他相处
@@ -86,9 +95,9 @@ This is an independent fan project with no affiliation to the artist or his agen
 
 ### 1 月 3 日的惊喜
 
-视频最后 6.4 秒并排展示了三种生日动画。
+为了庆祝 JUHOON 的生日，我在 1 月 3 日藏了三个小彩蛋。那天，如果小 Ju 恰好在桌面上陪你，你就有机会看到他在 **01:03** 对着月亮许愿、**13:03** 吹蜡烛，或是 **13:13** 戴着派对帽庆祝生日。时间按你电脑的本地时间计算。
 
-按电脑本地时间，01:03 月光许愿，13:03 吹蜡烛，13:13 派对帽庆祝。每次约 16 秒。请让电脑保持唤醒，并让程序在相应分钟内运行。错过不会补播。
+不用特意熬夜，也不用为了彩蛋一直开着电脑。每个小惊喜大约持续 16 秒，想一次看齐三个，随时都可以到[演示视频](demo.mp4)的最后 6.4 秒看看。🎂
 
 ### 隐私与本地文件
 
