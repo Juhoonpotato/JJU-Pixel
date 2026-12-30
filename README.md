@@ -48,9 +48,7 @@ Click the hanger, hover to try on an outfit, then click to save or press Esc to 
 
 ### A January 3 surprise
 
-To celebrate JUHOON’s birthday on January 3, I tucked three little surprises into JJU Pixel. If Ju happens to be keeping you company at one of these times, you’ll catch him making a moonlit wish at **01:03**, blowing out the candles at **13:03**, or celebrating in a party hat at **13:13** (your local time).
-
-No need to stay up or leave your computer on just for this. Each moment lasts about 16 seconds, and you can see all three side by side at the end of the [demo](demo.mp4) anytime. 🎂
+To celebrate JUHOON’s birthday on January 3, I tucked three little surprises into JJU Pixel. If Ju happens to be keeping you company at one of these times, you’ll catch him making a moonlit wish at **01:03**, blowing out the candles at **13:03**, or celebrating in a party hat at **13:13**.
 
 ### Privacy and local files
 
@@ -95,9 +93,7 @@ This is an independent fan project with no affiliation to the artist or his agen
 
 ### 1 月 3 日的惊喜
 
-为了庆祝 JUHOON 的生日，我在 1 月 3 日藏了三个小彩蛋。那天，如果小 Ju 恰好在桌面上陪你，你就有机会看到他在 **01:03** 对着月亮许愿、**13:03** 吹蜡烛，或是 **13:13** 戴着派对帽庆祝生日。时间按你电脑的本地时间计算。
-
-不用特意熬夜，也不用为了彩蛋一直开着电脑。每个小惊喜大约持续 16 秒，想一次看齐三个，随时都可以到[演示视频](demo.mp4)的最后 6.4 秒看看。🎂
+为了庆祝 JUHOON 的生日，我在 1 月 3 日藏了三个小彩蛋。那天，如果小 Ju 恰好在桌面上陪你，你就有机会看到他在 **01:03** 对着月亮许愿、**13:03** 吹蜡烛，或是 **13:13** 戴着派对帽庆祝生日。
 
 ### 隐私与本地文件
 
